@@ -23,16 +23,12 @@ Every vehicle runs on a physics system written from scratch rather than on the d
 * **Engine Sound Profiles:** Each vehicle has its own engine sound profile that reacts to RPM and load.
 * **Lights:** Working headlights with a switchable high beam, which you'll need at night and in caves.
 * **Immersion Details:** Wheel effects, a working horn and a dedicated driving camera.
-* **Ghost Mode on Spawn:** Freshly spawned vehicles pass through others for a short time, so players don't block or push each other at the start.
-* **Zone Barriers:** Invisible barriers keep vehicles out of restricted areas without getting in the way of players on foot.
 
 ### Deformable Snow
 * **Compactable Snow Layer:** Wheels press down and pack the snow, leaving real tracks that affect the next driver.
 * **Distant Snow:** A lightweight far-distance snow layer keeps the landscape white all the way to the horizon.
 * **Snow on Vehicles & Objects:** Cars, props and structures are covered with snow to match the season.
-* **Full Winter Mode:** A separate setting covers the entire map with deformable snow.
 * **How it works:** Deformation is handled by several levels of **EditableMesh** grids, so detail stays high near the player while performance stays stable.
-* **Winter Tools:** Built-in developer tools for scanning the map and marking up winter areas.
 
 ### Mud & Water
 * **Mud with Ruts:** Wheels dig ruts into the mud, and vehicle underbodies leave drag marks when the car bottoms out.
@@ -53,7 +49,7 @@ Every vehicle runs on a physics system written from scratch rather than on the d
 * **Guide & Tutorial:** A built-in guide and tutorial help new players learn the controls and mechanics.
 * **Shop:** Unlock new vehicles and items.
 * **Custom Controls:** Rebind controls to fit your own play style.
-* **Modern UI:** A clean, modern interface throughout the game.
+* **Modern UI:** A clean, modern, adaptive interface throughout the game.
 
 ### Technical Details
 * Fully custom vehicle physics (Shapecast + Raycast), independent of Roblox's built-in vehicle constraints.
