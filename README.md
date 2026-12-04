@@ -9,7 +9,7 @@
 </div>
 <table>
   <tr>
-     <td><img src="images/SkillTestGif.gif" width="600"></td>
+     <td><img src="images/SkillTestGif.gif" width="300"></td>
      <td><img src="images/Roblox 04.12.2026 23_14_01.png" width="300"></td>
      <td><img src="images/Roblox 04.12.2026 23_17_58.png" width="300"></td>
   </tr>
