@@ -5,13 +5,13 @@
 **Skilltest Simulator** is a challenging driving game on Roblox built around precision, control and patience. Players take on a series of increasingly difficult levels behind the wheel, getting through deep snow, sticky mud, rough cave trails and changing weather, all powered by a fully custom vehicle physics engine and a deformable terrain system.
 
 <div style="overflow-x: auto; padding: 10px 0;">
-   <img src="images/icon.jpg" height="300" style="margin-right: 10px;" />
+   <img src="images/SkillTestLogo.png" height="300" style="margin-right: 10px;" />
 </div>
 <table>
   <tr>
-     <td><img src="images/Skilltest.gif" width="300"></td>
-     <td><img src="images/Skilltest2.jpg" width="300"></td>
-     <td><img src="images/Skilltest3.jpg" width="300"></td>
+     <td><img src="images/SkillTestGif.gif" width="600"></td>
+     <td><img src="images/Roblox 04.12.2026 23_14_01.png" width="300"></td>
+     <td><img src="images/Roblox 04.12.2026 23_17_58.png" width="300"></td>
   </tr>
 </table>
 
